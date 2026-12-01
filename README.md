@@ -1,86 +1,145 @@
-# 🚚 Moving Solutions – Logistics & Removal Services Website
 
-**Website:** https://movingsolutions.com.au  
-**Technology:** WordPress
+<div align="left">
 
----
+  <h1>Moving Solutions – A logistics and removal company</h1>
 
-## 📌 Project Overview
+  <p>
+    <a href="https://movingsolutions.com.au" target="_blank">🌐 Visit Website</a>
+  </p>
 
-**Moving Solutions** is a professional logistics and removal services website offering **local removals, interstate relocations, specialist moving services, and B2B logistics solutions**.
+  <p><strong>Technology:</strong> WordPress</p>
 
-The objective of the project was to create a clear, trustworthy, and service-focused website that effectively communicates a wide range of moving services while encouraging customer enquiries through a smooth and user-friendly experience.
+</div>
 
----
+<hr>
 
-## 🎯 Project Goals
+<h2>Project Brief</h2>
 
-- Clearly present multiple removal and logistics services  
-- Build trust and credibility through professional design  
-- Improve enquiry generation for residential and commercial clients  
-- Deliver a scalable WordPress solution for ongoing service expansion  
+<p>
+  Moving Solutions is a professional firm specialising in local, interstate and specialised removals along with business to business logistics and property care.
+</p>
 
----
+<p>
+  To produce an easy to use and professional looking site that both clearly illustrates and promotes the businesses’ removal and logistics services and successfully stimulates customer enquires.
+</p>
 
-## 🚀 Key Features & Custom Development
+<hr>
 
-### 🏠 Service-Focused Content Structure
-- Dedicated sections for local, interstate, and specialist removals  
-- Clear explanations of service processes and benefits  
-- Structured navigation for easy service discovery  
+<h2>Project Requirements</h2>
 
-### 📩 Lead Generation & Enquiry Flow
-- Optimised enquiry and contact forms  
-- Clear call-to-action placement across service pages  
-- Conversion-focused layout to encourage quote requests  
+<ul>
+  <li>Showcase range of removal and logistics services</li>
+  <li>Establish brand authority and professionalism</li>
+  <li>Stimulate residential and business enquires</li>
+  <li>Provide a flexible WordPress site to allow for continued development.</li>
+</ul>
 
-### 🎨 Professional UI & Brand Presentation
-- Clean, modern design aligned with logistics and property care branding  
-- Consistent typography and spacing for readability  
-- Visual hierarchy that highlights key services and actions  
+<hr>
 
-### 📱 Responsive & Performance-Optimised
-- Fully responsive across desktop, tablet, and mobile  
-- Optimised images and assets for fast load times  
-- Smooth navigation and interaction flow  
+<h2>Website Features & Customisation</h2>
 
----
+<h3>Information Organisation</h3>
 
-## 🏢 Business & Brand Context
+<ul>
+  <li>Areas to showcase the different types of removals (local, interstate and specialisms)</li>
+  <li>Detailing of how services work and their benefits</li>
+  <li>Simple menu to browse services</li>
+</ul>
 
-Moving Solutions provides **reliable and professional moving services** with a strong focus on **care, precision, and customer satisfaction**.
+<h3>Enquiry & Quote Request</h3>
 
-The platform supports:
-- Residential and commercial removals  
-- Interstate relocation services  
-- Specialist moving requirements  
-- B2B logistics and property care solutions  
+<ul>
+  <li>Streamlined enquiry and quote request forms</li>
+  <li>Prominent calls to action throughout the site</li>
+  <li>Website layout to stimulate quote requests</li>
+</ul>
 
-The website was designed to reflect **trust, reliability, and operational expertise**, which are essential in the logistics and removals industry.
+<h3>🎨 Professional Design</h3>
 
----
+<ul>
+  <li>Contemporary yet appropriate style for the property and logistics sector</li>
+  <li>Uniform fonts and line spacing for optimal legibility</li>
+  <li>Visual emphasis on core services and calls to action</li>
+</ul>
 
-## 🧰 Technical Stack
+<h3>📱 Responsive & Optimised</h3>
 
-- **CMS:** WordPress  
-- **Frontend:** HTML, CSS, JavaScript  
-- **Forms:** Enquiry & quote request forms  
-- **Performance:** Optimised for speed and mobile usability  
+<ul>
+  <li>Site is fully responsive for desktop, tablet and mobile</li>
+  <li>Website is image and asset optimised for efficient loading</li>
+  <li>Easy to navigate and interact with</li>
+</ul>
 
----
+<hr>
 
-## 🎯 Outcome
+<h2>About The Business & Brand</h2>
 
-The final website delivers:
+<p>
+  Moving Solutions is a professional and dependable business, which places great importance on people orientated, accurate and customer focused service provision.
+</p>
 
-- Clear communication of moving and logistics services  
-- Strong trust-building professional design  
-- Improved enquiry and quote request flow  
-- Easy content and service management  
-- A scalable foundation for future business growth  
+<p>The system enables:</p>
 
----
+<ul>
+  <li>Domestic and business removal services</li>
+  <li>Interstate removal</li>
+  <li>Specialist removal</li>
+  <li>Plus, business to business logistics and property care.</li>
+</ul>
 
-👤 **Author**  
-Developed by **Mandeep Kumar**  
-For portfolio and demonstration purposes.
+<p>
+  As part of the logistics and removals sector, the website has been developed to exemplify dependability, professionalism and knowledge.
+</p>
+
+<hr>
+
+<h2>Technology</h2>
+
+<table>
+  <tr>
+    <td><strong>CMS</strong></td>
+    <td>WordPress</td>
+  </tr>
+  <tr>
+    <td><strong>Front-end code</strong></td>
+    <td>HTML, CSS and JavaScript</td>
+  </tr>
+  <tr>
+    <td><strong>Forms</strong></td>
+    <td>Enquiry and quote request forms</td>
+  </tr>
+  <tr>
+    <td><strong>Performance</strong></td>
+    <td>Fast and mobile friendly</td>
+  </tr>
+</table>
+
+<hr>
+
+<h2>Project Delivery</h2>
+
+<p>This site:</p>
+
+<ul>
+  <li>Effectively conveys the business’ logistics and removal services</li>
+  <li>Shows an authoritative and professional brand image</li>
+  <li>Successfully stimulates enquires and quote requests</li>
+  <li>Makes content and service information simple to manage</li>
+  <li>And provides a flexible base for further business development.</li>
+</ul>
+
+<hr>
+
+<h2>Author</h2>
+
+<p><strong>Mandeep Kumar</strong></p>
+
+<p>(N.B. This was produced for and is for portfolio and display only.)</p>
+
+<hr>
+
+<div align="left">
+  <a href="https://movingsolutions.com.au" target="_blank">
+    <strong>Moving Solutions – Visit Website ↗</strong>
+  </a>
+</div>
